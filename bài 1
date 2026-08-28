@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Quang Cảnh Việt Nam</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Quang Cảnh Đẹp Của Việt Nam</h1>
+
+        <p>
+            Việt Nam là một đất nước có nhiều cảnh đẹp thiên nhiên
+            và những địa danh nổi tiếng.
+        </p>
+    </header>
+
+
+    <main>
+
+        <section>
+            <h2>Giới thiệu</h2>
+
+            <p>
+                Việt Nam có nhiều cảnh quan tuyệt đẹp từ Bắc vào Nam.
+                Mỗi địa phương đều có những nét đặc trưng riêng,
+                từ núi non, biển đảo cho đến những thành phố cổ kính.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>Những địa điểm nổi tiếng</h2>
+
+            <ul>
+                <li>Vịnh Hạ Long</li>
+                <li>Phố cổ Hội An</li>
+                <li>Đà Nẵng</li>
+            </ul>
+        </section>
+
+
+        <section>
+            <h2>Thư viện hình ảnh</h2>
+
+            <img 
+                src="images/halong.jpg"
+                alt="Phong cảnh Vịnh Hạ Long với những ngọn núi đá giữa biển"
+                width="400">
+
+            <br><br>
+
+            <img 
+                src="images/hoian.jpg"
+                alt="Phố cổ Hội An với những ngôi nhà truyền thống và con đường cổ"
+                width="400">
+
+            <br><br>
+
+            <img 
+                src="images/danang.jpg"
+                alt="Bãi biển Đà Nẵng thành phố đáng sống"
+                width="400">
+
+        </section>
+
+
+        <section>
+            <h2>Tìm hiểu thêm</h2>
+
+            <p>
+                Bạn có thể tìm hiểu thêm về các địa điểm
+                và cảnh đẹp Việt Nam tại:
+            </p>
+
+            <a href="https://vietnam.travel/" target="_blank">
+                Vietnam Tourism
+            </a>
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>Bài tập HTML5 - Quang Cảnh Việt Nam</p>
+    </footer>
+
+</body>
+
+</html>
